@@ -1,12 +1,9 @@
+
 # Task Session 8 – Landing Page
 
 ## Project Preview
 
 ![Task Session 8 Preview](screenshots/preview.png)
-
-## Live Demo
-
-[View Live Website](https://basmala-amr-7.github.io/task_session_8/)
 
 ## Overview
 
@@ -22,12 +19,14 @@ The project focuses on creating a structured webpage with a navigation bar, hero
 ## Project Sections
 
 ### 1. Header Section
+
 - Navigation bar with Home, About, Contact Us, and Privacy links.
 - Background image.
 - Welcome heading.
 - Call-to-action links (Sign In and About Us).
 
 ### 2. Main Section
+
 - Introductory heading and description.
 - Image gallery containing three images.
 
@@ -79,6 +78,11 @@ task_session_8/
 - Applying spacing and typography.
 - Organizing project files and folders.
 
----
+## Author
 
-**Part of my Front-End Development learning journey at Creativa.**
+**Basmala Amr Elsayed**
+
+- GitHub: [Basmala-Amr-7](https://github.com/Basmala-Amr-7)
+- Project Repository: [Task Session 8](https://github.com/Basmala-Amr-7/task_session_8)
+- Live Demo: [Open Project](https://tasksession8.vercel.app/)
+- LinkedIn: [Basmala Amr](https://www.linkedin.com/in/basmala-amr-76aa8a37a/)
